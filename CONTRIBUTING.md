@@ -6,7 +6,17 @@ changes. Agents: read `welcome` in [compound.yaml](compound.yaml) first.
 
 ## Local setup
 
-Install Ruby 3.4.13, Node 22, SQLite, and libvips, then run:
+Install the Ruby version pinned in [`.ruby-version`](.ruby-version), Node 22,
+SQLite, and libvips. From the repository root, check that your active Ruby
+matches the project before running setup:
+
+```bash
+cat .ruby-version
+ruby -e 'puts RUBY_VERSION'
+```
+
+If the versions differ, switch to the pinned version with your Ruby version
+manager. Then run:
 
 ```bash
 bin/setup
